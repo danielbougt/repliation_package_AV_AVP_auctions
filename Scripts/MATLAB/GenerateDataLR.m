@@ -1,6 +1,6 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Creators: Daniel Bougt, Gagan Ghosh, Heng Liu							  %
-% Contact: daniel.bougt@gmail.com										  %
+% Contact: bougtdaniel@gmail.com										  %
 % Description of file: This code creates one data-set ('stored_results')  %
 %   that contains 'no_sims' bid-data sets and associated variables. Each  %
 %   data-set contains data from 'J' sequences of auctions. The data-set   %
