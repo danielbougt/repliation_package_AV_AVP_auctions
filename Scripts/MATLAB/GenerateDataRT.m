@@ -1,6 +1,6 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Creators: Daniel Bougt, Gagan Ghosh, Heng Liu							  %
-% Contact: daniel.bougt@gmail.com										  %
+% Contact: bougtdaniel@gmail.com										  %
 % Description of file: Run this code to create one data-set that contains %
 %   'no_sims' bid-data sets and associated variables. Each data-set       %
 %   contains data from 'J' sequences of auctions. The data-set that is    %
