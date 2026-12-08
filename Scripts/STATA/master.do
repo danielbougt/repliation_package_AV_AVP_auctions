@@ -1,9 +1,9 @@
 /****************************************************************************/
-/* Creators: Daniel Bougt, Gagan Ghosh, Heng Liu						 	*/
-/* Contact: daniel.bougt@gmail.com										 	*/
-/* Description of file: Run this code to replicate the Monte Carlo of the	*/
-/*	 regression test (section 5.2) of the paper.							*/
-/*																		  	*/
+/* Creators: Daniel Bougt, Gagan Ghosh, Heng Liu						               	*/
+/* Contact: bougtdaniel@gmail.com										                       	*/
+/* Description of file: Run this code to replicate the Monte Carlo of the	  */
+/*	 regression test (section 5.2) of the paper.							              */
+/*																		  	                                  */
 /****************************************************************************/
 
 /* Set project-directory*/
