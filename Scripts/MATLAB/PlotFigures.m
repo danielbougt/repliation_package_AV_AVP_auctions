@@ -1,6 +1,6 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Creators: Daniel Bougt, Gagan Ghosh, Heng Liu							  %
-% Contact: daniel.bougt@gmail.com										  %
+% Contact: bougtdaniel@gmail.com										  %
 % Description of file: Run this code to plot CDFs of pseudo-valuations in %
 %       different price bins, \undeline{B}_x (p_group). The code generates%
 %       an average over the data-set generated in "simData.m" file, and   %
