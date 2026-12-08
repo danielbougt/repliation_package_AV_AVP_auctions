@@ -1,6 +1,6 @@
 /****************************************************************************/
 /* Creators: Daniel Bougt, Gagan Ghosh, Heng Liu						 	*/
-/* Contact: daniel.bougt@gmail.com										 	*/
+/* Contact: bougtdaniel@gmail.com										 	*/
 /* Description of file: Run this code to estimate \hat{\gamma}_sample,     	*/
 /*		s.e.(\hat{\gamma})_sample (bootstrapped), N_sample, 				*/
 /*		min(\hat{v})_sample, and max(\hat{v})_sample for each simulation	*/
