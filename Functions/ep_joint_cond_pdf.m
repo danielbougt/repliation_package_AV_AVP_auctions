@@ -1,6 +1,6 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Creators: Daniel Bougt, Gagan Ghosh, Heng Liu							  %
-% Contact: daniel.bougt@gmail.com										  %
+% Contact: bougtdaniel@gmail.com										  %
 % Description of file: function to estimate equation (9), using           %
 %       epanechnikov kernel and rule of thumb bandwidth.                  %
 %       Estimator of f(y|x_1=y,x_2)f(x_1=y,x_2)                           %   
