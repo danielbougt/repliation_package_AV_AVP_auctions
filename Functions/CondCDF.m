@@ -1,6 +1,6 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Creator: Daniel Bougt, Gagano Ghosh, Heng Liu							  %
-% Contact: daniel.bougt@gmail.com										  %
+% Contact: bougtdaniel@gmail.com										  %
 % Description of file: Function to get the empirical CDFs of r.v. x1 and  %
 %       x2 over the range supp(x1)Usupp(x2). The width of each interval   %
 %       is 0.005.                                                         %
