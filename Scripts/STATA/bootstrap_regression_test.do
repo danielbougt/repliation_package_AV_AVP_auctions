@@ -1,6 +1,6 @@
 /****************************************************************************/
 /* Creators: Daniel Bougt, Gagan Ghosh, Heng Liu						 	*/
-/* Contact: daniel.bougt@gmail.com										 	*/
+/* Contact: bougtdaniel@gmail.com										 	*/
 /* Description of file: Run this code to produce inputs to table 3 in the 	*/
 /*		paper.																*/
 /*																		  	*/
