@@ -1,6 +1,6 @@
 /****************************************************************************/
 /* Creators: Daniel Bougt, Gagan Ghosh, Heng Liu						 	*/
-/* Contact: daniel.bougt@gmail.com										 	*/
+/* Contact: bougtdaniel@gmail.com										 	*/
 /* Description of file: Run this code to estimate the true \gamma.			*/
 /*																		  	*/
 /* Descripton of locals to set before running the code:					  	*/
