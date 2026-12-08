@@ -1,6 +1,6 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Creators: Daniel Bougt, Gagan Ghosh, Heng Liu							  %
-% Contact: daniel.bougt@gmail.com										  %
+% Contact: bougtdaniel@gmail.com										  %
 % Description of file: Run this code to implement the LR test described in%
 %       Bougt et al. (2023) using data that has been generated from       %
 %       "GenerateDataLR.m".                                               %
